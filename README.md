@@ -1,17 +1,19 @@
 # Ammar-net 1.8.1 for Windows x64
 
 # Installaion Guide:
-1. Download the Program 
-2. Extract the Folder  
-3. Password = ammar-pwd  
+
+1. Download the Program
+2. Extract the Folder
+3. Password = ammar-pwd
 4. go To the Windows Folder and Run Ammar-net-Setup-x64
 5. If face an error just click the file Check-Defender
 6. You are Good to go.
 
 Note:
+
 1. After installation whenever you turn-on you System if it not work automatically just double-click the file Check-Startup
-2. Just need atleast Two Network Adaptor to turn it on [if you only have 1 it will auto turn off] 
-3. You can also manage it how you want to use it from Right bottom by click the app icon in [show hidden app]
+2. Just need atleast Two Network Adaptor to turn it on \[if you only have 1 it will auto turn off]
+3. You can also manage it how you want to use it from Right bottom by click the app icon in \[show hidden app]
 4. You can Enable the Game Mode when you do gaming for best Speed
 5. While using browser it will do load-balancing and will auto chose your best internet speed or you can set Mannulay by changing Interface Metrix
 6. If you are using the same Network on Ethernet and Wifi it will bost your adaptor to give you stable speed both Upload and Download
@@ -21,7 +23,7 @@ Note:
 
 ## Windows Security
 
-Leave Microsoft Defender and SmartScreen enabled. If Windows blocks a file, stop and check Windows Security > Virus & threat protection > Protection history. Do not restore a quarantined file or add an exclusion. Check-Defender.cmd is an optional local read-only check for matching Defender records. No results do not establish safety. If SmartScreen shows a reputation warning, note its exact wording and publisher. The installer and app are unsigned. SHA256SUMS.txt identifies these build files for troubleshooting and does not certify trust.
+Leave Microsoft Defender and SmartScreen enabled. If Windows blocks a file, stop and check Windows Security > Virus \& threat protection > Protection history. Do not restore a quarantined file or add an exclusion. Check-Defender.cmd is an optional local read-only check for matching Defender records. No results do not establish safety. If SmartScreen shows a reputation warning, note its exact wording and publisher. The installer and app are unsigned. SHA256SUMS.txt identifies these build files for troubleshooting and does not certify trust.
 
 ## Install and start automatically
 
@@ -80,3 +82,24 @@ Wait for Merging before starting a fresh multi-connection download. For an ongoi
 During active hours, open a new site and start an IDM download with several segments. Run Check-Routing.cmd and press R after 10 seconds. Compare Down MiB and Up MiB for each program and adapter. Look for chrome.exe on Ethernet and increasing IDMan.exe download totals on Ethernet and Wi-Fi. For uploads, start several files together in a desktop sync app and compare Up MiB on each adapter. Check for a third adapter with three or more parallel connections. The flow column counts successful TCP connections and opened UDP sockets. The counters cover captured traffic only and reset on restart or adapter removal. The local status file stores application names and totals, with no destination URLs in these counters.
 
 Automated tests cover Windows table parsing with sample data, browser helpers, adapter choice, byte accounting, and the schedule. Live Windows installation and ISP performance require a Windows machine. The source is based on Ammar-net 1.7.0 and the upstream net-merge project. See LICENSE and THIRD-PARTY-NOTICES.md.
+
+## Application Screenshots
+
+
+
+!\[Ammar-net Screenshot 1](Screenshots/main.png)
+
+
+
+!\[Ammar-net Screenshot 2](Screenshots/network.png)
+
+
+
+!\[Ammar-net Screenshot 3](Screenshots/speed.png)
+
+## Video Demonstration
+
+
+
+\[Watch Ammar-net Working Demo](Demo/ammar-net-demo.mp4)
+
