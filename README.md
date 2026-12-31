@@ -2,11 +2,22 @@
 
 # Installaion Guide:
 1. Download the Program 
-2. Extract the Folder go To the Windows Folder and Run Ammar-net-Setup-x64
-3. If face an error just click the file Check-Defender
-4. You are Good to go.
-5. After installation whenever you turn-on you System if it not work automatically just double-click the file Check-Startup
-6. You can also manage it how you want to use it from Right bottom by click the app icon in [show hidden app]
+2. Extract the Folder  
+3. Password = ammar-pwd  
+4. go To the Windows Folder and Run Ammar-net-Setup-x64
+5. If face an error just click the file Check-Defender
+6. You are Good to go.
+
+Note:
+1. After installation whenever you turn-on you System if it not work automatically just double-click the file Check-Startup
+2. Just need atleast Two Network Adaptor to turn it on [if you only have 1 it will auto turn off] 
+3. You can also manage it how you want to use it from Right bottom by click the app icon in [show hidden app]
+4. You can Enable the Game Mode when you do gaming for best Speed
+5. While using browser it will do load-balancing and will auto chose your best internet speed or you can set Mannulay by changing Interface Metrix
+6. If you are using the same Network on Ethernet and Wifi it will bost your adaptor to give you stable speed both Upload and Download
+7. More Internet Adaptor More Speed you will Get As Reference check screen shoot as i am using 3 Adaptors
+
+
 
 ## Windows Security
 
