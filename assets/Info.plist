@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>Ammar-net</string>
+<key>CFBundleIdentifier</key><string>local.ammar.Ammar-net</string>
+<key>CFBundleExecutable</key><string>launch</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Ammar-net.icns</string>
+<key>CFBundleShortVersionString</key><string>1.0.0</string>
+<key>LSUIElement</key><true/>
+</dict></plist>

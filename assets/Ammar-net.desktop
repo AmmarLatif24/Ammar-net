@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Ammar-net
+GenericName=Network connection balancer
+Exec=/usr/local/bin/Ammar-net tray
+Icon=Ammar-net
+Terminal=false
+Categories=Network;Utility;

@@ -1,0 +1,5 @@
+#!/bin/sh
+if [ -x /opt/Ammar-net/bin/Ammar-net ]; then
+  exec /opt/Ammar-net/bin/Ammar-net tray
+fi
+exec /usr/local/bin/Ammar-net tray
