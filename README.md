@@ -84,11 +84,5 @@ During active hours, open a new site and start an IDM download with several segm
 Automated tests cover Windows table parsing with sample data, browser helpers, adapter choice, byte accounting, and the schedule. Live Windows installation and ISP performance require a Windows machine. The source is based on Ammar-net 1.7.0 and the upstream net-merge project. See LICENSE and THIRD-PARTY-NOTICES.md.
 
 
-## Application Screenshots
-
-!\[Ammar-net Screenshot](Screenshots/Screenshotsmain1.png)
-
-## Video Demonstration
-
-\[Watch Ammar-net Working Demo](Demo/Watch Ammar-net Working Demo.mp4)
+## 
 
