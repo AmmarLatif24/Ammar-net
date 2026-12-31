@@ -1,5 +1,13 @@
 # Ammar-net 1.8.1 for Windows x64
 
+# Installaion Guide:
+1. Download the Program 
+2. Extract the Folder go To the Windows Folder and Run Ammar-net-Setup-x64
+3. If face an error just click the file Check-Defender
+4. You are Good to go.
+5. After installation whenever you turn-on you System if it not work automatically just double-click the file Check-Startup
+6. You can also manage it how you want to use it from Right bottom by click the app icon in [show hidden app]
+
 ## Windows Security
 
 Leave Microsoft Defender and SmartScreen enabled. If Windows blocks a file, stop and check Windows Security > Virus & threat protection > Protection history. Do not restore a quarantined file or add an exclusion. Check-Defender.cmd is an optional local read-only check for matching Defender records. No results do not establish safety. If SmartScreen shows a reputation warning, note its exact wording and publisher. The installer and app are unsigned. SHA256SUMS.txt identifies these build files for troubleshooting and does not certify trust.
